@@ -1,0 +1,110 @@
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  ::-webkit-scrollbar { display: none; }
+  html, body {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    background: transparent;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+  }
+  .f5-container {
+    width: 100%;
+    padding: 16px 8px;
+    text-align: center;
+  }
+  .f5-title {
+    color: #003366;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 16px;
+    display: block;
+  }
+  .f5-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    width: 100%;
+  }
+  @media (min-width: 600px) {
+    .f5-grid { grid-template-columns: repeat(4, 1fr); }
+  }
+  .f5-card {
+    background: #ffffff;
+    border: 2px solid #ffcc00;
+    border-radius: 10px;
+    min-height: 85px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 6px;
+  }
+  .f5-icon {
+    width: 28px; height: 28px;
+    fill: #ffcc00;
+    margin-bottom: 6px;
+    flex-shrink: 0;
+  }
+  .f5-card p {
+    color: #003366;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.2;
+    text-transform: uppercase;
+    text-align: center;
+  }
+  @media (min-width: 600px) {
+    .f5-card p { font-size: 11px; }
+    .f5-icon { width: 32px; height: 32px; }
+  }
+</style>
+
+<div class="f5-container" id="main">
+  <span class="f5-title">🎁 BENEFÍCIOS</span>
+  <div class="f5-grid">
+    <div class="f5-card">
+      <svg class="f5-icon" viewBox="0 0 24 24"><path d="M20 6h-8l-2-2H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2z"/></svg>
+      <p>Material Digital</p>
+    </div>
+    <div class="f5-card">
+      <svg class="f5-icon" viewBox="0 0 24 24"><path d="M9 21c0 .55.45 1 1 1h4c.55 0 1-.45 1-1v-1H9v1zm3-19C8.14 2 5 5.14 5 9c0 2.38 1.19 4.47 3 5.74V17c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2.26c1.81-1.27 3-3.36 3-5.74 0-3.86-3.14-7-7-7z"/></svg>
+      <p>Prática Real</p>
+    </div>
+    <div class="f5-card">
+      <svg class="f5-icon" viewBox="0 0 24 24"><path d="M17 3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V7l-4-4z"/></svg>
+      <p>Modelos Prontos</p>
+    </div>
+    <div class="f5-card">
+      <svg class="f5-icon" viewBox="0 0 24 24"><path d="M18 17H6v-2h12v2zm0-4H6v-2h12v2zm0-4H6V7h12v2z"/></svg>
+      <p>Certificado 40h</p>
+    </div>
+    <div class="f5-card">
+      <svg class="f5-icon" viewBox="0 0 24 24"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+      <p>Suporte VIP</p>
+    </div>
+    <div class="f5-card">
+      <svg class="f5-icon" viewBox="0 0 24 24"><path d="M20 18c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2H0v2h24v-2h-4zM4 6h16v10H4V6z"/></svg>
+      <p>Sem Notebook</p>
+    </div>
+    <div class="f5-card">
+      <svg class="f5-icon" viewBox="0 0 24 24"><path d="M13.13 22.19L11.5 18.36 7.64 16.73l3.86-1.62 1.63-3.84 1.62 3.84 3.86 1.62-3.86 1.63-1.62 3.83zM5.5 18l1.09-2.41L9 14.5l-2.41-1.09L5.5 11l-1.09 2.41L2 14.5l2.41 1.09L5.5 18zm7-12l1.09 2.41L16 9.5l-2.41 1.09L12.5 13l-1.09-2.41L9 9.5l2.41-1.09L12.5 6z"/></svg>
+      <p>IA Produtiva</p>
+    </div>
+    <div class="f5-card">
+      <svg class="f5-icon" viewBox="0 0 24 24"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3L1 9l11 6 9-4.91V17h2V9L12 3z"/></svg>
+      <p>Foco Total</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Envia a altura real do conteúdo para o Google Sites redimensionar o iframe
+  function sendHeight() {
+    var h = document.getElementById('main').scrollHeight;
+    window.parent.postMessage({ type: 'resize', height: h + 32 }, '*');
+  }
+  // Dispara ao carregar e ao redimensionar a janela (troca entre mobile/desktop)
+  window.addEventListener('load', sendHeight);
+  window.addEventListener('resize', sendHeight);
+</script>
